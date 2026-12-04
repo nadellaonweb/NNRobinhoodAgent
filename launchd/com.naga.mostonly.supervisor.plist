@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.naga.mostonly.supervisor</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/naveennadella/Trading Space/NNRobinhoodAgent/launchd/run_most_only_supervisor.sh</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>/Users/naveennadella/Trading Space/NNRobinhoodAgent</string>
+
+  <key>RunAtLoad</key>
+  <true/>
+
+  <key>KeepAlive</key>
+  <true/>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PYTHONPATH</key>
+    <string>/Users/naveennadella/Trading Space/NNRobinhoodAgent</string>
+    <key>PYTHONUNBUFFERED</key>
+    <string>1</string>
+  </dict>
+
+  <key>StandardOutPath</key>
+  <string>/Users/naveennadella/Trading Space/NNRobinhoodAgent/logs/most_only_launchd_stdout.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>/Users/naveennadella/Trading Space/NNRobinhoodAgent/logs/most_only_launchd_stderr.log</string>
+</dict>
+</plist>

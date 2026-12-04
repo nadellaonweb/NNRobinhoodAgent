@@ -1,0 +1,7 @@
+pandas
+numpy
+python-dotenv
+loguru
+ta
+pytest
+requests
